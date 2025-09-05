@@ -19,9 +19,10 @@ A simple and clean website made using HTML and CSS that visually explains fundam
 
 ## 🚀 Live Demo
 
-- Check it out here 👉 [AI Concepts Website](https://manali07d.github.io/ai-concept-web/)
+- Check it out here 👉 [AI Concepts Website](https://manali07d.github.io/ai-concepts/)
 
 ---
 
 Made with ❤️ by -Manali Desai
+
 
